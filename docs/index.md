@@ -9,3 +9,4 @@
    * [Materials from DataTrieste 2021 ](https://codata-rda-datascienceschools.github.io/Materials/DataTrieste2021/)
    * [Materials from DataAtlanta2022 ](https://codata-rda-datascienceschools.github.io/Materials/DataAtlanta2022/)
    * [Materials from DataHeredia2024 ](https://codata-rda-datascienceschools.github.io/Materials/DataHeredia2024/)
+   * [Materials from DataTrieste 2026 ](https://github.com/CODATA-RDA-DataScienceSchools/Materials/tree/master/docs/DataTrieste2026)
